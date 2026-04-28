@@ -1,0 +1,8 @@
+run_name: export_trt
+onnx_path: artifacts/export/model.onnx
+engine_path: artifacts/export/model.engine
+fp16: true
+max_workspace_gb: 2.0
+batch: 1
+seq_len: 128
+

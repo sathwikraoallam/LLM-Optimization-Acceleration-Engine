@@ -1,0 +1,10 @@
+run_name: export_onnx
+checkpoint: artifacts/train/train_small/checkpoints/latest.pt
+device: cuda
+onnx_path: artifacts/export/model.onnx
+batch: 1
+seq_len: 128
+opset: 17
+atol: 0.001
+rtol: 0.001
+

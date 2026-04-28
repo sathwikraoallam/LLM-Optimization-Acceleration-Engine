@@ -1,0 +1,8 @@
+run_name: prune_heads
+in_checkpoint: artifacts/train/train_small/checkpoints/latest.pt
+out_checkpoint: artifacts/pruned/pruned_heads_latest.pt
+device: cuda
+method: structured_heads
+amount: 0.0
+heads_to_prune_per_layer: 1
+

@@ -1,0 +1,14 @@
+run_name: bench
+checkpoint: artifacts/train/train_small/checkpoints/latest.pt
+pruned_checkpoint: artifacts/pruned/pruned_latest.pt
+onnx_path: artifacts/export/model.onnx
+trt_engine_path: artifacts/export/model.engine
+device: cuda
+backend: torch_eager
+backends: [torch_eager, torch_compile, onnxruntime, tensorrt]
+warmup_iters: 10
+iters: 50
+batches: [1, 4, 8]
+seq_lens: [32, 64, 128]
+out_dir: artifacts/bench/latest
+

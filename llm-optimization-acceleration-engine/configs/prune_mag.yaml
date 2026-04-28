@@ -1,0 +1,8 @@
+run_name: prune_mag
+in_checkpoint: artifacts/train/train_small/checkpoints/latest.pt
+out_checkpoint: artifacts/pruned/pruned_latest.pt
+device: cuda
+method: magnitude_unstructured
+amount: 0.5
+heads_to_prune_per_layer: 1
+
